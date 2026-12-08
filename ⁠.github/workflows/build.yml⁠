@@ -20,3 +20,4 @@ jobs:
         with:
           name: rivals-3dsx-file
           path: "*.3dsx"
+
